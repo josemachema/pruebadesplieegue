@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academia Stellar — Formando el Futuro</title>
+  <meta name="description" content="Academia Stellar es una institución educativa de excelencia que combina tradición académica con innovación pedagógica para formar a los líderes del mañana." />
+  <meta property="og:title" content="Academia Stellar — Formando el Futuro" />
+  <meta property="og:description" content="Excelencia académica, valores sólidos y un ambiente inspirador para que cada alumno alcance su máximo potencial." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════  NAVBAR  ═══════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo" aria-label="Academia Stellar inicio">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 4L36 12V20C36 28.8 29.2 37 20 39C10.8 37 4 28.8 4 20V12L20 4Z" fill="url(#grad1)" stroke="var(--gold)" stroke-width="1.5"/>
+            <path d="M20 10L22.5 17H30L24 21.5L26 28L20 24L14 28L16 21.5L10 17H17.5L20 10Z" fill="var(--gold)" opacity="0.9"/>
+            <defs>
+              <linearGradient id="grad1" x1="4" y1="4" x2="36" y2="39" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0A1628"/>
+                <stop offset="1" stop-color="#1a2d4f"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Academia Stellar</span>
+          <span class="logo-sub">Excelencia Educativa</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#programas" class="nav-link">Programas</a></li>
+        <li><a href="#instalaciones" class="nav-link">Instalaciones</a></li>
+        <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <a href="#inscripcion" class="btn btn-primary nav-cta" id="nav-cta-btn">Inscríbete Ahora</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════  HERO  ═══════════════════════ -->
+  <section class="hero" id="inicio" aria-label="Sección principal">
+    <div class="hero-bg">
+      <img src="images/school_hero.png" alt="Campus de Academia Stellar desde el aire" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="var(--gold)" stroke="var(--gold)" stroke-width="1" stroke-linejoin="round"/></svg>
+        30 años de excelencia académica
+      </div>
+      <h1 class="hero-title">Formando los <span class="highlight">Líderes</span><br/>del Mañana</h1>
+      <p class="hero-desc">Una comunidad educativa que inspira, desafía y transforma. Donde cada alumno descubre su potencial y construye el camino hacia un futuro brillante.</p>
+      <div class="hero-actions">
+        <a href="#inscripcion" class="btn btn-primary btn-lg" id="hero-inscripcion-btn">Solicitar Información</a>
+        <a href="#nosotros" class="btn btn-ghost btn-lg" id="hero-nosotros-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M10 8L14 12L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Conoce más
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="1200">0</span>
+          <span class="stat-label">Estudiantes</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Tasa de titulación</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="85">0</span>
+          <span class="stat-label">Docentes certificados</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M7 10L12 15L17 10" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  NOSOTROS  ═══════════════════════ -->
+  <section class="section about" id="nosotros" aria-label="Acerca de nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="img-primary reveal-left">
+            <img src="images/students_learning.png" alt="Estudiantes aprendiendo en clase" loading="lazy" />
+          </div>
+          <div class="img-accent reveal-left" style="animation-delay:.15s">
+            <img src="images/campus_library.png" alt="Biblioteca del campus" loading="lazy" />
+          </div>
+          <div class="img-badge reveal-scale">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"/></svg>
+            <strong>ISO 9001</strong>
+            <span>Certificados</span>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-tag">Nuestra Historia</div>
+          <h2 class="section-title">Tradición e Innovación en perfecta armonía</h2>
+          <p class="section-desc">Desde 1994, Academia Stellar ha sido un faro de educación de calidad en la región. Combinamos una sólida formación académica con las metodologías pedagógicas más innovadoras del mundo.</p>
+          <div class="pillars">
+            <div class="pillar" id="pillar-excelencia">
+              <div class="pillar-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="var(--gold)" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3>Excelencia Académica</h3>
+                <p>Programas curriculares alineados con estándares internacionales y metodologías probadas.</p>
+              </div>
+            </div>
+            <div class="pillar" id="pillar-valores">
+              <div class="pillar-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="var(--gold)" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3>Valores y Carácter</h3>
+                <p>Formación integral que va más allá del conocimiento, construyendo personas íntegras y compasivas.</p>
+              </div>
+            </div>
+            <div class="pillar" id="pillar-innovacion">
+              <div class="pillar-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="var(--gold)" stroke-width="2"/><path d="M12 8v4l3 3" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3>Innovación Continua</h3>
+                <p>Tecnología educativa de vanguardia integrada en todos nuestros procesos de enseñanza.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  PROGRAMAS  ═══════════════════════ -->
+  <section class="section programs" id="programas" aria-label="Nuestros programas educativos">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Oferta Educativa</div>
+        <h2 class="section-title centered">Nuestros Programas</h2>
+        <p class="section-desc centered">Desde preescolar hasta preparatoria, ofrecemos una educación continua y coherente que acompaña cada etapa del desarrollo de tus hijos.</p>
+      </div>
+      <div class="programs-grid">
+        <div class="program-card reveal" id="card-preescolar" style="--delay:0ms">
+          <div class="program-number">01</div>
+          <div class="program-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Preescolar</h3>
+          <p>Aprendizaje a través del juego y la exploración. Desarrollamos la curiosidad natural de los niños de 3 a 5 años.</p>
+          <div class="program-meta">
+            <span>3 – 5 años</span>
+            <a href="#contacto" class="program-link" aria-label="Más información sobre Preescolar">Ver más →</a>
+          </div>
+        </div>
+        <div class="program-card featured reveal" id="card-primaria" style="--delay:100ms">
+          <div class="program-badge">Popular</div>
+          <div class="program-number">02</div>
+          <div class="program-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Primaria</h3>
+          <p>Bases sólidas en ciencias, matemáticas, artes y humanidades. Seis años de formación académica integral y equilibrada.</p>
+          <div class="program-meta">
+            <span>6 – 11 años</span>
+            <a href="#contacto" class="program-link" aria-label="Más información sobre Primaria">Ver más →</a>
+          </div>
+        </div>
+        <div class="program-card reveal" id="card-secundaria" style="--delay:200ms">
+          <div class="program-number">03</div>
+          <div class="program-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 12v5c3 3 9 3 12 0v-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Secundaria</h3>
+          <p>Desarrollamos el pensamiento crítico, las habilidades sociales y la orientación vocacional en la etapa adolescente.</p>
+          <div class="program-meta">
+            <span>12 – 14 años</span>
+            <a href="#contacto" class="program-link" aria-label="Más información sobre Secundaria">Ver más →</a>
+          </div>
+        </div>
+        <div class="program-card reveal" id="card-preparatoria" style="--delay:300ms">
+          <div class="program-number">04</div>
+          <div class="program-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Preparatoria</h3>
+          <p>Bachillerato con doble certificación nacional e internacional. Preparación sólida para el ingreso a las mejores universidades.</p>
+          <div class="program-meta">
+            <span>15 – 17 años</span>
+            <a href="#contacto" class="program-link" aria-label="Más información sobre Preparatoria">Ver más →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  STATS BAND  ═══════════════════════ -->
+  <section class="stats-band" aria-label="Estadísticas de la institución">
+    <div class="container">
+      <div class="band-grid">
+        <div class="band-item reveal">
+          <div class="band-num" data-target="30">0</div>
+          <span class="band-label">Años de historia</span>
+        </div>
+        <div class="band-item reveal" style="animation-delay:.1s">
+          <div class="band-num" data-target="1200">0</div>
+          <span class="band-label">Estudiantes activos</span>
+        </div>
+        <div class="band-item reveal" style="animation-delay:.2s">
+          <div class="band-num" data-target="85">0</div>
+          <span class="band-label">Docentes certificados</span>
+        </div>
+        <div class="band-item reveal" style="animation-delay:.3s">
+          <div class="band-num" data-target="5000">0</div>
+          <span class="band-label">Egresados exitosos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  INSTALACIONES  ═══════════════════════ -->
+  <section class="section facilities" id="instalaciones" aria-label="Instalaciones del campus">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Infraestructura</div>
+        <h2 class="section-title centered">Un Campus para Inspirar</h2>
+        <p class="section-desc centered">Nuestras instalaciones de clase mundial crean el ambiente perfecto para el aprendizaje, la creatividad y el crecimiento personal.</p>
+      </div>
+      <div class="facilities-grid">
+        <div class="facility-card large reveal" id="facility-biblioteca">
+          <img src="images/campus_library.png" alt="Biblioteca moderna del campus con amplias áreas de estudio" loading="lazy" />
+          <div class="facility-overlay">
+            <div class="facility-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" stroke="white" stroke-width="2"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h3>Biblioteca Digital</h3>
+            <p>+50,000 títulos físicos y acceso a bases de datos internacionales</p>
+          </div>
+        </div>
+        <div class="facility-features reveal-right">
+          <div class="feature-item" id="feature-lab">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h3>Laboratorios STEM</h3>
+              <p>Equipamiento de última generación para ciencias, tecnología e ingeniería</p>
+            </div>
+          </div>
+          <div class="feature-item" id="feature-deportes">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="var(--gold)" stroke-width="2"/><path d="M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" stroke="var(--gold)" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <h3>Instalaciones Deportivas</h3>
+              <p>Canchas multifuncionales, alberca olímpica y gimnasio completo</p>
+            </div>
+          </div>
+          <div class="feature-item" id="feature-arte">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.66 0 3-.83 3-2.5 0-.7-.27-1.37-.75-1.87-.13-.15-.21-.34-.21-.56 0-.45.36-.81.81-.81H17c3.31 0 5-1.69 5-5 0-4.42-4.48-8-10-8z" stroke="var(--gold)" stroke-width="2"/><circle cx="6.5" cy="11.5" r="1.5" fill="var(--gold)"/><circle cx="9.5" cy="7.5" r="1.5" fill="var(--gold)"/><circle cx="14.5" cy="7.5" r="1.5" fill="var(--gold)"/><circle cx="17.5" cy="11.5" r="1.5" fill="var(--gold)"/></svg>
+            </div>
+            <div>
+              <h3>Talleres de Arte</h3>
+              <p>Estudios de pintura, música, teatro y artes digitales para el desarrollo creativo</p>
+            </div>
+          </div>
+          <div class="feature-item" id="feature-tecnologia">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" stroke="var(--gold)" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h3>Aulas Digitales</h3>
+              <p>Pizarrones interactivos y conectividad Wi-Fi en todo el campus</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  TESTIMONIOS  ═══════════════════════ -->
+  <section class="section testimonials" id="testimonios" aria-label="Testimonios de nuestra comunidad">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Comunidad</div>
+        <h2 class="section-title centered">Lo que dicen de nosotros</h2>
+        <p class="section-desc centered">La voz de padres, alumnos y egresados es nuestro mayor orgullo.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" id="testimonial-1">
+          <div class="quote-icon" aria-hidden="true">"</div>
+          <p>"Academia Stellar transformó a mi hijo. No solo mejoró académicamente, sino que desarrolló una confianza y un amor por el aprendizaje que perdurará toda su vida. El equipo docente es verdaderamente excepcional."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="var(--gold)" stroke-width="2"/><path d="M6 20v-2a4 4 0 0 1 8 0v2" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <strong>María González</strong>
+              <span>Madre de familia, generación 2023</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="5 estrellas">★★★★★</div>
+        </div>
+        <div class="testimonial-card featured-testimonial reveal" id="testimonial-2" style="animation-delay:.1s">
+          <div class="quote-icon" aria-hidden="true">"</div>
+          <p>"Estudié mi bachillerato aquí y ahora soy médico. Los valores y la disciplina que me inculcaron en Academia Stellar fueron fundamentales en mi éxito universitario y profesional. Un regalo de por vida."</p>
+          <div class="testimonial-author">
+            <img src="images/teacher_portrait.png" alt="Dr. Carlos Mendoza, egresado destacado" loading="lazy" class="author-photo" />
+            <div>
+              <strong>Dr. Carlos Mendoza</strong>
+              <span>Egresado, generación 2010 · Médico Cirujano</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="5 estrellas">★★★★★</div>
+        </div>
+        <div class="testimonial-card reveal" id="testimonial-3" style="animation-delay:.2s">
+          <div class="quote-icon" aria-hidden="true">"</div>
+          <p>"La combinación de rigor académico con actividades extracurriculares es perfecta. Mis hijos han encontrado sus pasiones, ya sea en las ciencias, el deporte o las artes. Escuela completa en todo sentido."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="var(--gold)" stroke-width="2"/><path d="M6 20v-2a4 4 0 0 1 8 0v2" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <strong>Roberto y Ana Fierro</strong>
+              <span>Padres de familia, 3 hijos en la institución</span>
+            </div>
+          </div>
+          <div class="stars" aria-label="5 estrellas">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  INSCRIPCION  ═══════════════════════ -->
+  <section class="section enrollment" id="inscripcion" aria-label="Formulario de inscripción">
+    <div class="container">
+      <div class="enrollment-grid">
+        <div class="enrollment-info reveal-left">
+          <div class="section-tag">Únete a nuestra familia</div>
+          <h2 class="section-title">Empieza el viaje hacia la excelencia</h2>
+          <p class="section-desc">Inscripciones abiertas para el ciclo escolar 2025-2026. Cupos limitados. Completa el formulario y uno de nuestros asesores académicos se pondrá en contacto contigo en menos de 24 horas.</p>
+          <div class="enrollment-benefits">
+            <div class="benefit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+              Respuesta en menos de 24 horas
+            </div>
+            <div class="benefit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+              Visita guiada al campus sin costo
+            </div>
+            <div class="benefit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+              Becas y facilidades de pago disponibles
+            </div>
+            <div class="benefit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+              Periodo de adaptación garantizado
+            </div>
+          </div>
+        </div>
+        <div class="enrollment-form reveal-right">
+          <form class="contact-form" id="contact-form" novalidate aria-label="Formulario de solicitud de información">
+            <h3>Solicitar Información</h3>
+            <div class="form-group">
+              <label for="parent-name">Nombre del padre/tutor</label>
+              <input type="text" id="parent-name" name="parent-name" placeholder="Juan García" required autocomplete="name" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="juan@email.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" name="phone" placeholder="+52 (000) 000-0000" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="grade">Nivel educativo de interés</label>
+              <select id="grade" name="grade" required>
+                <option value="" disabled selected>Selecciona un nivel</option>
+                <option value="preescolar">Preescolar (3 – 5 años)</option>
+                <option value="primaria">Primaria (6 – 11 años)</option>
+                <option value="secundaria">Secundaria (12 – 14 años)</option>
+                <option value="preparatoria">Preparatoria (15 – 17 años)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje (opcional)</label>
+              <textarea id="message" name="message" rows="3" placeholder="¿Tienes alguna pregunta o comentario adicional?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-form-btn">
+              <span class="btn-text">Enviar Solicitud</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" stroke="currentColor" stroke-width="2"/><polygon points="22 2 15 22 11 13 2 9 22 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </button>
+            <p class="form-note">Al enviar, aceptas nuestra <a href="#" class="text-link">política de privacidad</a>.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  CONTACTO  ═══════════════════════ -->
+  <section class="section contact-info" id="contacto" aria-label="Información de contacto">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Contáctanos</div>
+        <h2 class="section-title centered">Estamos para ayudarte</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal" id="contact-direccion">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="var(--gold)" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="var(--gold)" stroke-width="2"/></svg>
+          </div>
+          <h3>Dirección</h3>
+          <p>Av. del Conocimiento 4500,<br/>Col. Las Estrellas, C.P. 64000<br/>Monterrey, N.L., México</p>
+        </div>
+        <div class="contact-card reveal" id="contact-telefono" style="animation-delay:.1s">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.07 6.07l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="var(--gold)" stroke-width="2"/></svg>
+          </div>
+          <h3>Teléfono</h3>
+          <p><a href="tel:+528181234567" class="text-link">+52 (81) 8123-4567</a><br/><a href="tel:+528181234568" class="text-link">+52 (81) 8123-4568</a><br/>Lun – Vie: 8:00 – 18:00</p>
+        </div>
+        <div class="contact-card reveal" id="contact-email" style="animation-delay:.2s">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="var(--gold)" stroke-width="2"/><polyline points="22,6 12,13 2,6" stroke="var(--gold)" stroke-width="2"/></svg>
+          </div>
+          <h3>Correo</h3>
+          <p><a href="mailto:admisiones@academiastellar.edu" class="text-link">admisiones@academiastellar.edu</a><br/><a href="mailto:info@academiastellar.edu" class="text-link">info@academiastellar.edu</a></p>
+        </div>
+        <div class="contact-card reveal" id="contact-horario" style="animation-delay:.3s">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="var(--gold)" stroke-width="2"/><polyline points="12 6 12 12 16 14" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Horario Escolar</h3>
+          <p>Lunes a Viernes<br/>07:00 – 15:30 hrs<br/>Actividades extra: hasta 18:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo" aria-label="Academia Stellar inicio">
+            <div class="logo-icon">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M20 4L36 12V20C36 28.8 29.2 37 20 39C10.8 37 4 28.8 4 20V12L20 4Z" fill="url(#grad2)" stroke="var(--gold)" stroke-width="1.5"/>
+                <path d="M20 10L22.5 17H30L24 21.5L26 28L20 24L14 28L16 21.5L10 17H17.5L20 10Z" fill="var(--gold)" opacity="0.9"/>
+                <defs><linearGradient id="grad2" x1="4" y1="4" x2="36" y2="39"><stop stop-color="#0A1628"/><stop offset="1" stop-color="#1a2d4f"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Academia Stellar</span>
+              <span class="logo-sub">Excelencia Educativa</span>
+            </div>
+          </a>
+          <p class="footer-desc">Formando personas íntegras, ciudadanos responsables y profesionales de excelencia desde 1994.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook de Academia Stellar" id="social-facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram de Academia Stellar" id="social-instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube de Academia Stellar" id="social-youtube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58a2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Institución</h4>
+          <ul role="list">
+            <li><a href="#nosotros">Nuestra historia</a></li>
+            <li><a href="#nosotros">Misión y visión</a></li>
+            <li><a href="#instalaciones">Instalaciones</a></li>
+            <li><a href="#contacto">Directorio</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Programas</h4>
+          <ul role="list">
+            <li><a href="#programas">Preescolar</a></li>
+            <li><a href="#programas">Primaria</a></li>
+            <li><a href="#programas">Secundaria</a></li>
+            <li><a href="#programas">Preparatoria</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Recursos</h4>
+          <ul role="list">
+            <li><a href="#">Portal de padres</a></li>
+            <li><a href="#">Calendario escolar</a></li>
+            <li><a href="#">Becas</a></li>
+            <li><a href="#">Blog educativo</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>© 2025 Academia Stellar. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Aviso de Privacidad</a>
+          <a href="#">Términos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/><polyline points="22 4 12 14.01 9 11.01" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>
+    <span>¡Solicitud enviada! Te contactaremos pronto.</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
